@@ -21,3 +21,4 @@ class Vehicle(models.Model):
     doors = fields.Integer(string="Doors")
     notes = fields.Text(string="Notes")
     customer_id = fields.Many2one(comodel_name="autofix.customer", string="Customer")
+    service_ids = fields.Many2many(comodel_name="autofix.service", string="Services")

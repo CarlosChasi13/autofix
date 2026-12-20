@@ -25,6 +25,7 @@
                             <field name="brand"/>
                             <field name="model"/>
                             <field name="year"/>
+                            <field name="customer_id"/>
                             <field name="color"/>
                         </group>
                         <group>
@@ -34,6 +35,7 @@
                             <field name="vin"/>
                             <field name="doors"/>
                             <field name="notes"/>
+                            <field name="service_ids" widget="many2many_tags"/>
                         </group>
                     </sheet>
                 </form>

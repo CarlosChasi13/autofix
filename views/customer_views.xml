@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <data>
+        <record id="autofix.customer_view_list" model="ir.ui.view">
+            <field name="name">autofix.customer.list</field>
+            <field name="model">autofix.customer</field>
+            <field name="arch" type="xml">
+                <list string="Customers">
+                    <field name="name"/>
+                    <field name="phone"/>
+                    <field name="email"/>
+                </list>
+            </field>
+        </record>
+        <record id="autofis.customer_view_form" model="ir.ui.view">
+            <field name="name">autofix.customer.form</field>
+            <field name="model">autofix.customer</field>
+            <field name="arch" type="xml">
+                    <form string="Customer">
+                        <group>
+                            <field name="name"/>
+                            <field name="birthdate"/>
+                            <field name="phone"/>
+                            <field name="email"/>
+                            <field name="id_card"/>
+                            <field name="address"/>
+                        </group>
+                        <notebook>
+                            <page string="Vehicles">
+                                <field name="vehicle_ids">
+                                    <list>
+                                        <field name="plate"/>
+                                        <field name="brand"/>
+                                        <field name="model"/>
+                                        <field name="year"/>
+                                    </list>
+                                </field>
+                            </page>
+                        </notebook>
+                    
+                    <field name="vehicle_ids"/>
+                </form>
+            </field>
+        </record>
+        <record id="autofix.customer_action" model="ir.actions.act_window">
+            <field name="name">Customers</field>
+            <field name="model">autofix.customer</field>
+            <field name="view_model">list,form</field>
+        </record>
+    </data>
+    
+</odoo>

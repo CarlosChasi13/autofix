@@ -29,6 +29,7 @@
         'views/views.xml',
         'views/templates.xml',
         'views/vehicle_views.xml',
+        'views/customer_views.xml',
         'views/menu.xml',
     ],
     # only loaded in demonstration mode

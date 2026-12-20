@@ -10,5 +10,12 @@
             parent="main_menu"
             action="autofix.vehicle_action"
             sequence="10"/>
+        <menuitem 
+            id="autofix.customer_menu"
+            name="Customer"
+            parent="main_menu"
+            action="autofix.customer_action"
+            sequence="20"
+        />
     </data>
 </odoo>
